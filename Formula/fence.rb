@@ -5,21 +5,21 @@
 class Fence < Formula
   desc "Lightweight, container-free sandbox for running commands with network and filesystem restrictions"
   homepage "https://github.com/fencesandbox/fence"
-  version "0.1.66"
+  version "0.1.67"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fencesandbox/fence/releases/download/v0.1.66/fence_0.1.66_Darwin_x86_64.tar.gz"
-      sha256 "4c3099886711efcc196fed83f7a22d2917e9be9cb7b21e0949fff867363cfd69"
+      url "https://github.com/fencesandbox/fence/releases/download/v0.1.67/fence_0.1.67_Darwin_x86_64.tar.gz"
+      sha256 "e66197208a6d2b377053df53a18dcb29e898a7aca80a172ace9450a334ccde82"
 
       define_method(:install) do
         bin.install "fence"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fencesandbox/fence/releases/download/v0.1.66/fence_0.1.66_Darwin_arm64.tar.gz"
-      sha256 "cdac9e27379c601a1b4bd01000b3eacc5aea0bd8e3fa0b012356333c80aed447"
+      url "https://github.com/fencesandbox/fence/releases/download/v0.1.67/fence_0.1.67_Darwin_arm64.tar.gz"
+      sha256 "a6ef690bd89f2bfe0eefa194790e5c40d6b7162872e303e89e0913cb8731b639"
 
       define_method(:install) do
         bin.install "fence"
@@ -29,15 +29,15 @@ class Fence < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fencesandbox/fence/releases/download/v0.1.66/fence_0.1.66_Linux_x86_64.tar.gz"
-      sha256 "09ac7fa27bfa80c06ce5da074abe6c7b498c42df3c95acad5e052d7dfd926830"
+      url "https://github.com/fencesandbox/fence/releases/download/v0.1.67/fence_0.1.67_Linux_x86_64.tar.gz"
+      sha256 "cfe2af18c6feaf0269e524c8904de2bb14a1503054e59ebf584a902096bad2c7"
       define_method(:install) do
         bin.install "fence"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fencesandbox/fence/releases/download/v0.1.66/fence_0.1.66_Linux_arm64.tar.gz"
-      sha256 "2eeba73c7ddf138da9e646c7a57f7e2d37c4e4443beeb7f846151c580e1374f7"
+      url "https://github.com/fencesandbox/fence/releases/download/v0.1.67/fence_0.1.67_Linux_arm64.tar.gz"
+      sha256 "db22029e7f6b770112a95002f3ff06f5467086bc6463053f861fb97ef57b2a70"
       define_method(:install) do
         bin.install "fence"
       end
